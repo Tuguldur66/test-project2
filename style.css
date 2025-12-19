@@ -1,0 +1,26 @@
+.box {
+  height: 200px;
+  width: 200px;
+  background-color: aquamarine;
+  font-size: 32px;
+  font-weight: bold;
+  cursor: pointer;
+  user-select: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.container {
+  height: fit-content;
+  width: 850px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(3, 1fr);
+  column-gap: 5px;
+  row-gap: 15px;
+}
+
+.selected-box {
+  background-color: white;
+}
